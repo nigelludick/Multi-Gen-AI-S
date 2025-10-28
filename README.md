@@ -21,4 +21,4 @@ Write a detailed description of the image you want to create
 Click "Generate Image" (this takes 5-10 seconds)
 View your generated image and download it to your device
 💡 Pro tip: Be specific about style, colors, mood, and composition. Example: "A minimalist workspace with a laptop, coffee cup, and plants, natural lighting, Scandinavian design"
- project link:https://multi-gen-ai-studio-739b1fd5.base44.app
+ project link:https://multi-gen-ai-studio-739b1fd5.base44.app/
